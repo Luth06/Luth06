@@ -28,5 +28,5 @@ Mahasiswa S1 Informatika di **UPN "Veteran" Jawa Timur** (Surabaya) dan peserta 
 
 ## Kontak
 
-- **LinkedIn:** [linkedin.com/in/muhammad-zacky-b964a9411](https://www.linkedin.com/in/muhammad-zacky-b964a9411/)
+- **LinkedIn:** [linkedin.com/in/muhammad-zulham-nur-zacky](https://www.linkedin.com/in/muhammad-zulham-nur-zacky/)
 - **Email:** muhammadzacky060405@gmail.com
